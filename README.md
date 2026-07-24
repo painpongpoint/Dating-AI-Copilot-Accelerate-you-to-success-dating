@@ -14,6 +14,7 @@ A streamlined workflow leveraging Google Gemini to analyze Bumble chats in real-
 2. Open the Gemini Side Panel or Side-by-Side browser window.
 3. Copy the system prompt from `prompts/statement_challenge.txt`.
 4. Paste the match's last message to generate 3 instant high-converting replies.
+   Also, all the prompt can be made as a skills to expidite the complete proccess
 
 ## 📜 Prompt Template
 See `/prompts/` directory for full system prompts.
